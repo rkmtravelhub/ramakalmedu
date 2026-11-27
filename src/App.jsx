@@ -892,6 +892,14 @@ function App() {
                   </li>
                 ))}
               </ol>
+              <div className="plan-more">
+                <a className="arrow-btn dark" href="/ramakkalmedu-one-day-itinerary/">
+                  <span>Full one-day itinerary</span>
+                  <i aria-hidden="true">
+                    <ArrowUpRight size={16} strokeWidth={2.2} />
+                  </i>
+                </a>
+              </div>
             </div>
           </div>
         </section>
@@ -1117,6 +1125,7 @@ function App() {
                 </button>
               ),
             )}
+            <a href="/ramakkalmedu-one-day-itinerary/">One-day Plan</a>
           </nav>
         </div>
         <div className="container footer-bottom">

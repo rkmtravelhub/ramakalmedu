@@ -22,6 +22,7 @@ import { ArrowBtn, CONTACT, MAPS_URL, PHONE_DISPLAY, Photo, SectionHead, SocialL
 const nav = [
   ["Home", "/"],
   ["Jeep Safari", "/jeep-safari/"],
+  ["One-day Plan", "/ramakkalmedu-one-day-itinerary/"],
   ["Stay", "/#stay"],
   ["Facilities", "/#facilities"],
   ["Gallery", "/#gallery"],

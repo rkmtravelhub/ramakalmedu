@@ -10,6 +10,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         jeepSafari: resolve(__dirname, 'jeep-safari/index.html'),
+        itinerary: resolve(__dirname, 'ramakkalmedu-one-day-itinerary/index.html'),
       },
     },
   },

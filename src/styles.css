@@ -1804,3 +1804,21 @@ a.wa-float,
 a.brand {
   text-decoration: none;
 }
+
+/* ---------- inline text link ---------- */
+a.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--forest);
+  text-decoration: none;
+}
+a.text-link:hover {
+  text-decoration: underline;
+}
+.plan-more {
+  margin-top: 22px;
+}
