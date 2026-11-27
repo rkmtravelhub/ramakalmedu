@@ -1,2 +1,3 @@
 node_modules/.cache/
 .ssr/
+node_modules/.vite/lock/
