@@ -1822,3 +1822,49 @@ a.text-link:hover {
 .plan-more {
   margin-top: 22px;
 }
+
+/* ---------- guide page: more guides ---------- */
+.guide-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+a.guide-link {
+  display: block;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+a.guide-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+a.guide-link span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 16px;
+  font-weight: 700;
+  font-size: 15px;
+}
+a.guide-link:hover span {
+  color: var(--forest);
+}
+@media (max-width: 520px) {
+  .guide-links {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  a.guide-link span {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+}

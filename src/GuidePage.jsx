@@ -1,108 +1,31 @@
 import React, { useEffect, useState } from "react";
-import { ArrowRight, Car, Clock, Mail, Menu, MessageCircle, Minus, Phone, Plus, Shirt, Sunrise, Users, X } from "lucide-react";
+import { ArrowRight, BedDouble, Car, Clock, Mail, Menu, MessageCircle, Minus, Phone, Plus, Shirt, Sunrise, Users, X } from "lucide-react";
 import { LogoMark } from "./Logo";
 import { ArrowBtn, CONTACT, MAPS_URL, PHONE_DISPLAY, Photo, SectionHead, SocialLinks, Tag } from "./App";
+import { guides, guideSlugs } from "./guides";
 
-/* Ramakkalmedu one-day itinerary — answers "what to do in Ramakkalmedu in a day"
-   searches and links them to RKM Travel Hub. */
+/* One template for every Ramakkalmedu guide page (data in ./guides.js). */
 
-export const PATH = "/ramakkalmedu-one-day-itinerary/";
-
-const nav = [
-  ["Home", "/"],
-  ["One-day Plan", PATH],
-  ["Jeep Safari", "/jeep-safari/"],
-  ["Stay", "/#stay"],
-  ["Facilities", "/#facilities"],
-  ["Gallery", "/#gallery"],
-  ["Contact", "/#contact"],
-];
-
-const plan = [
-  {
-    time: "6:00 am",
-    title: "Sunrise over the Western Ghats",
-    text: "Start early for mist rolling over the hills and the first light on the Tamil Nadu plains below.",
-    img: "20260927_070308",
-  },
-  {
-    time: "8:00 am",
-    title: "FreshUp & breakfast at RKM Travel Hub",
-    text: "Clean bathrooms and toilets for the whole group, a café for breakfast and tea, and space for buses and vans.",
-    img: "rkm_travel_hub_board",
-  },
-  {
-    time: "9:30 am",
-    title: "Ramakkal rock & Kuravan–Kurathi statue",
-    text: "Walk up to the Ramakkal viewpoint on the Kerala–Tamil Nadu border and see the Kuravan and Kurathi statue overlooking the valley.",
-    img: "ramakalmedu_rock_tamilnadu_view",
-  },
-  {
-    time: "11:30 am",
-    title: "Windmill ridges",
-    text: "The breezy grasslands and wind turbines that make Ramakkalmedu one of the windiest places in Kerala.",
-    img: "ramakalmedu_windmills_elevated_view",
-  },
-  {
-    time: "1:00 pm",
-    title: "Lunch & rest",
-    text: "Come back to the hub to eat, refresh and pick up spices, home-made chocolates and gifts from Galaxy Purchase Hub.",
-    img: "RamaKalMedu_view",
-  },
-  {
-    time: "3:00 pm",
-    title: "Off-road jeep safari to Amappara",
-    text: "Ride the red-earth trails to Amappara (Tortoise Rock) and hilltop viewpoints with a local jeep.",
-    img: "ramakalmedu_jeeps_signboard",
-    link: ["/jeep-safari/", "Jeep safari details"],
-  },
-  {
-    time: "5:30 pm",
-    title: "Sunset at the viewpoints",
-    text: "Golden light over the windmills and the patchwork fields of Tamil Nadu.",
-    img: "ramakalmedu_windmills",
-  },
-  {
-    time: "7:00 pm",
-    title: "Campfire & overnight stay",
-    text: "Stay on with a campfire, then sleep over in the dormitory, a tent or a homestay.",
-    img: "20260927_065616",
-    link: ["/#stay", "Stay options"],
-  },
-];
-
-const tips = [
-  [Clock, "How much time?", "A relaxed visit takes a full day. If you are short of time, the viewpoints and windmills fit into half a day."],
-  [Sunrise, "Best time to visit", "September to March is the most pleasant. Early morning and late evening give the best light; afternoons can be very windy."],
-  [Shirt, "What to carry", "A light jacket for the wind, good walking shoes, water and sunscreen. Keep caps and phones secure on the windy rocks."],
-  [Users, "Coming as a group?", "School, college and corporate groups can book FreshUp, food, dormitory and jeeps together at RKM Travel Hub."],
-  [Car, "Getting here", "Ramakkalmedu is in Idukki district, about 75 km from Thekkady and 100 km from Munnar by road."],
-];
-
-const faqs = [
-  [
-    "What can I do in Ramakkalmedu in one day?",
-    "See the sunrise, visit the Ramakkal rock viewpoint and the Kuravan–Kurathi statue, walk the windmill ridges, take an off-road jeep safari to Amappara (Tortoise Rock) and end with the sunset. RKM Travel Hub can help with FreshUp, food, jeeps and an overnight stay.",
-  ],
-  [
-    "Is one day enough for Ramakkalmedu?",
-    "Yes, one full day covers the main viewpoints, windmills and a jeep safari. Stay overnight if you want both sunset and sunrise.",
-  ],
-  [
-    "Where can tourist groups freshen up in Ramakkalmedu?",
-    `RKM Travel Hub has FreshUp rooms, toilets, a café and bus and van support. Call or WhatsApp ${PHONE_DISPLAY}.`,
-  ],
-  [
-    "How far is Ramakkalmedu?",
-    "Roughly 75 km from Thekkady, 100 km from Munnar, 130 km from Kottayam and 150 km from Kochi.",
-  ],
-];
+const ICONS = { BedDouble, Car, Clock, Shirt, Sunrise, Users };
 
 const waLink = (text, number = CONTACT) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
-const PLAN_TEXT =
-  "Hi RKM Travel Hub! I'm planning a day at Ramakkalmedu.\n\nDate:\nNumber of people:\nNeed (FreshUp / food / jeep safari / stay):";
 
-export default function Itinerary() {
+export default function GuidePage({ slug }) {
+  const g = guides[slug];
+  const PATH = `/${slug}/`;
+  const PLAN_TEXT = g.wa;
+  const plan = g.steps;
+  const tips = g.tips;
+  const faqs = g.faqs;
+  const nav = [
+    ["Home", "/"],
+    ["Travel Guide", "/travel-guide/"],
+    ["Jeep Safari", "/jeep-safari/"],
+    ["Stay", "/ramakkalmedu-stay-camping/"],
+    ["Groups", "/ramakkalmedu-group-trips/"],
+    ["Contact", "/#contact"],
+  ];
+  const others = guideSlugs.filter((s) => s !== slug);
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(0);
@@ -184,8 +107,8 @@ export default function Itinerary() {
         <section className="hero sub" id="top">
           <div className="hero-frame">
             <Photo
-              name="ramakalmedu_rock_tamilnadu_view"
-              alt="The Ramakkal rock above the fields of Tamil Nadu"
+              name={g.hero}
+              alt={g.heroAlt}
               sizes="100vw"
               eager
               className="hero-img"
@@ -195,18 +118,15 @@ export default function Itinerary() {
               <nav className="crumbs" aria-label="Breadcrumb">
                 <a href="/">Home</a>
                 <span aria-hidden="true">/</span>
-                <span>One-day itinerary</span>
+                <span>{g.crumb}</span>
               </nav>
-              <Tag light>Sunrise · Viewpoints · Windmills · Jeep safari</Tag>
+              <Tag light>{g.tag}</Tag>
               <h1>
-                Ramakkalmedu
+                {g.h1[0]}
                 <br />
-                in one day
+                {g.h1[1]}
               </h1>
-              <p>
-                A simple sunrise-to-campfire plan for Ramakkalmedu, Idukki: the Ramakkal rock, Kuravan–Kurathi statue,
-                windmill ridges and an off-road jeep safari to Amappara, with FreshUp and food at RKM Travel Hub.
-              </p>
+              <p>{g.intro}</p>
               <div className="hero-actions">
                 <ArrowBtn variant="light" href={waLink(PLAN_TEXT)}>
                   Plan your day on WhatsApp
@@ -223,9 +143,9 @@ export default function Itinerary() {
           <div className="container">
             <SectionHead
               center
-              tag="The plan"
-              title="Sunrise to campfire"
-              text="Times are a guide. Move things around to suit your group, the weather and how early you arrive."
+              tag={g.sectionTag}
+              title={g.sectionTitle}
+              text={g.sectionText}
             />
             <div className="why-timeline">
               {plan.map((s, i) => (
@@ -235,7 +155,7 @@ export default function Itinerary() {
                   </div>
                   <span className="why-dot" aria-hidden="true" />
                   <div className="why-text">
-                    <span className="why-no">{s.time}</span>
+                    <span className="why-no">{s.label}</span>
                     <h3>{s.title}</h3>
                     <p>{s.text}</p>
                     {s.link && (
@@ -254,13 +174,16 @@ export default function Itinerary() {
           <div className="container">
             <SectionHead tag="Good to know" title="Tips for your visit" />
             <div className="know-grid">
-              {tips.map(([Icon, title, text]) => (
+              {tips.map(([icon, title, text]) => {
+                const Icon = ICONS[icon] || Clock;
+                return (
                 <div className="know-card" key={title}>
                   <Icon size={26} />
                   <h3>{title}</h3>
                   <p>{text}</p>
                 </div>
-              ))}
+                );
+              })}
             </div>
             <div className="team-office">
               <LogoMark size={46} />
@@ -277,7 +200,7 @@ export default function Itinerary() {
           <div className="container faq-grid">
             <div>
               <Tag>FAQ</Tag>
-              <h2 className="display-sm">Planning a day in Ramakkalmedu</h2>
+              <h2 className="display-sm">Questions about Ramakkalmedu</h2>
               <p className="muted">
                 Message us on WhatsApp with your date and group size, or email{" "}
                 <a href="mailto:rkmtravelhub@gmail.com">rkmtravelhub@gmail.com</a>.
@@ -299,6 +222,30 @@ export default function Itinerary() {
                   </div>
                 );
               })}
+            </div>
+          </div>
+        </section>
+
+        <section className="section">
+          <div className="container">
+            <SectionHead tag="More guides" title="Plan the rest of your trip" />
+            <div className="guide-links">
+              {others.map((o) => (
+                <a key={o} href={`/${o}/`} className="guide-link">
+                  <Photo name={guides[o].hero} alt="" sizes="(max-width: 760px) 50vw, 20vw" />
+                  <span>
+                    {guides[o].h1.join(" ")}
+                    <ArrowRight size={16} />
+                  </span>
+                </a>
+              ))}
+              <a href="/jeep-safari/" className="guide-link">
+                <Photo name="ramakalmedu_jeeps_signboard" alt="" sizes="(max-width: 760px) 50vw, 20vw" />
+                <span>
+                  Ramakkalmedu jeep safari
+                  <ArrowRight size={16} />
+                </span>
+              </a>
             </div>
           </div>
         </section>

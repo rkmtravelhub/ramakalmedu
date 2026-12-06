@@ -1125,6 +1125,7 @@ function App() {
                 </button>
               ),
             )}
+            <a href="/travel-guide/">Travel Guide</a>
             <a href="/ramakkalmedu-one-day-itinerary/">One-day Plan</a>
           </nav>
         </div>
