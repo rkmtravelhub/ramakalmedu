@@ -2,7 +2,7 @@
    /<slug>/ (see scripts/make-guides.mjs). These URLs were live before the
    2026-11 redesign and are still in Google's index, so keep the slugs. */
 
-const DIST = "Roughly 75 km from Thekkady, 100 km from Munnar, 130 km from Kottayam and 150 km from Kochi.";
+const DIST = "Roughly 40 km from Thekkady, 60 km from Munnar, 130 km from Kottayam and 140 km from Kochi.";
 const PHONE = "+91 90746 85552";
 
 export const guides = {
@@ -185,7 +185,7 @@ export const guides = {
       ["Sunrise", "Best time to visit", "September to March is the most pleasant. Early morning and late evening give the best light; afternoons can be very windy."],
       ["Shirt", "What to carry", "A light jacket for the wind, good walking shoes, water and sunscreen. Keep caps and phones secure on the windy rocks."],
       ["Users", "Coming as a group?", "School, college and corporate groups can book FreshUp, food, dormitory and jeeps together at RKM Travel Hub."],
-      ["Car", "Getting here", "Ramakkalmedu is in Idukki district, about 75 km from Thekkady and 100 km from Munnar by road."],
+      ["Car", "Getting here", "Ramakkalmedu is in Idukki district, about 40 km from Thekkady and 60 km from Munnar by road."],
     ],
     faqs: [
       ["What can I do in Ramakkalmedu in one day?", "See the sunrise, visit the Ramakkal rock viewpoint and the Kuravan–Kurathi statue, walk the windmill ridges, take an off-road jeep safari to Amappara (Tortoise Rock) and end with the sunset. RKM Travel Hub can help with FreshUp, food, jeeps and an overnight stay."],

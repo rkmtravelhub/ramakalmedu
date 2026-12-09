@@ -280,7 +280,7 @@ const faqs = [
   ],
   [
     "How far is Ramakalmedu?",
-    "Roughly 75 km from Thekkady, 100 km from Munnar, 130 km from Kottayam and 150 km from Kochi.",
+    "Roughly 40 km from Thekkady, 60 km from Munnar, 130 km from Kottayam and 140 km from Kochi.",
   ],
   [
     "What should I pack?",
@@ -996,10 +996,10 @@ function App() {
               </p>
               <div className="distance-list">
                 {[
-                  ["Thekkady", "~75 km"],
-                  ["Munnar", "~100 km"],
+                  ["Thekkady", "~40 km"],
+                  ["Munnar", "~60 km"],
                   ["Kottayam", "~130 km"],
-                  ["Kochi", "~150 km"],
+                  ["Kochi", "~140 km"],
                 ].map(([a, b]) => (
                   <div key={a}>
                     <span>{a}</span>
