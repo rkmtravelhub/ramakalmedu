@@ -116,7 +116,7 @@ const places = [
     preset: "Tortoise Rock / local attraction",
     tag: "Viewpoint",
     img: "ramakalmedu_rock_view",
-    text: "The iconic rock and viewpoint at the heart of the Ramakalmedu landscape.",
+    text: "The iconic rock and viewpoint at the heart of the Ramakkalmedu landscape.",
   },
   {
     title: "Tortoise Rock",
@@ -161,7 +161,7 @@ const moods = {
     text: "Wide views, quiet moments and the feeling of being above the valleys.",
   },
   "Campfire Night": {
-    img: "20260927_065616",
+    img: "ramakkalmedu_tamilnadu_valley_morning_mist",
     text: "End the day slowly with warm food, stories, mountain air and a campfire.",
   },
   Adventure: {
@@ -183,7 +183,7 @@ const moods = {
 };
 
 const experienceCards = [
-  ["Refresh", "20260927_070308", "Arrive, freshen up and take a comfortable pause in the hills."],
+  ["Refresh", "ramakkalmedu_golden_sunrise_hills", "Arrive, freshen up and take a comfortable pause in the hills."],
   ["Explore", "ramakalmedu_rock_elevated_rear_view", "Rocks, viewpoints, windmills, trails and valley panoramas."],
   ["Experience", "ramakalmedu_tamilnadu_town_view", "Food, local culture, nature and the spirit of Idukki."],
 ];
@@ -196,7 +196,7 @@ const whyUs = [
   },
   {
     title: "Stay your way",
-    img: "20260927_065616",
+    img: "ramakkalmedu_tamilnadu_valley_morning_mist",
     text: "Choose a dormitory, tent stay or homestay — and finish the evening around a campfire under the mountain sky.",
   },
   {
@@ -213,7 +213,7 @@ const whyUs = [
 
 const stays = [
   ["Dormitory", "Group-friendly, practical accommodation for tours, schools and families.", "rkm_travel_hub_board"],
-  ["Tent Stay", "A closer-to-nature outdoor option, perfect with a campfire night.", "20260927_065544"],
+  ["Tent Stay", "A closer-to-nature outdoor option, perfect with a campfire night.", "ramakkalmedu_western_ghats_morning_hills"],
   ["Homestay", "A relaxed, local-style stay for travellers wanting a longer experience.", "RamaKalMedu_view"],
 ];
 
@@ -232,7 +232,7 @@ const facilities = [
   [Grape, "Vineyard Visit", "Add a Cumbum-side vineyard visit to your day trip."],
   [Mountain, "Tortoise Rock", "Explore Tortoise Rock / Amappara and its off-road route."],
   [Bus, "Bus & Van Support", "A convenient stop for tourist buses and group travel."],
-  [Info, "Tourist Information", "Local tips to help plan your Ramakalmedu visit."],
+  [Info, "Tourist Information", "Local tips to help plan your Ramakkalmedu visit."],
   [Wifi, "Wi-Fi & Backup", "Free Wi-Fi, power backup and security."],
 ];
 
@@ -255,18 +255,18 @@ const dayPlans = {
 };
 
 const gallery = [
-  ["RamaKalMedu_Nature_view_WM1", "Ramakalmedu panorama"],
+  ["RamaKalMedu_Nature_view_WM1", "Ramakkalmedu panorama"],
   ["rkm_travel_hub_board", "RKM Travel Hub – FreshUp & Dormitory"],
   ["ramakalmedu_jeeps_signboard", "Safari jeeps at Ramakkalmedu"],
   ["ramakalmedu_jeep_tourism_entrance", "Jeeps at the Ramakkalmedu Tourism Project entrance"],
-  ["ramakalmedu_rock_view", "Ramakalmedu rock"],
+  ["ramakalmedu_rock_view", "Ramakkalmedu rock"],
   ["ramakalmedu_windmills", "Windmills on the ridge"],
   ["ramakalmedu_tamilnadu_longview", "Tamil Nadu farmlands"],
-  ["20260927_070308", "Golden morning hills"],
+  ["ramakkalmedu_golden_sunrise_hills", "Golden morning hills"],
   ["ramakalmedu_tortoise", "Tortoise Rock"],
   ["ramakalmedu_malamuzhakki_vezhambal", "Malamuzhakki Vezhambal sculpture"],
   ["ramakalmedu_rock_tamilnadu_view", "Rock and valley view"],
-  ["20260927_065130", "Sky over the Ghats"],
+  ["ramakkalmedu_jeep_ride_morning_sky", "Sky over the Ghats"],
 ];
 
 const faqs = [
@@ -279,7 +279,7 @@ const faqs = [
     "Dormitory stay for groups, tent stay for a closer-to-nature night, and homestay for a relaxed local experience. Tell us your date and group size and we'll confirm what suits you.",
   ],
   [
-    "How far is Ramakalmedu?",
+    "How far is Ramakkalmedu?",
     "Roughly 40 km from Thekkady, 60 km from Munnar, 130 km from Kottayam and 140 km from Kochi.",
   ],
   [
@@ -462,7 +462,7 @@ function App() {
     const text =
       typeof message === "string"
         ? message
-        : "Hi RKM Travel Hub! I would like to know more about visiting Ramakalmedu.";
+        : "Hi RKM Travel Hub! I would like to know more about visiting Ramakkalmedu.";
     window.open(`https://wa.me/${CONTACT}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   };
 
@@ -599,9 +599,10 @@ function App() {
             <div className="hero-shade" />
             <div className="hero-content">
               <Tag light>
-                <MapPin size={14} /> Ramakalmedu · Idukki, Kerala
+                <MapPin size={14} /> Ramakkalmedu · Idukki, Kerala
               </Tag>
               <h1>
+                <span className="hero-h1-place">Ramakkalmedu</span>
                 Where Divinity
                 <br />
                 Meets Nature.
@@ -615,7 +616,7 @@ function App() {
                   Plan Your Visit
                 </ArrowBtn>
                 <button className="ghost-btn" type="button" onClick={() => scrollTo("explore")}>
-                  Explore Ramakalmedu
+                  Explore Ramakkalmedu
                 </button>
               </div>
               <div className="hero-chips">
@@ -640,11 +641,24 @@ function App() {
         <section className="section about">
           <div className="container narrow center-text">
             <Tag>About Us</Tag>
-            <h2 className="display">Your gateway to authentic Ramakalmedu</h2>
+            <h2 className="display">Your gateway to authentic Ramakkalmedu</h2>
             <p className="lead">
               RKM Travel Hub brings everything a hill trip needs into one welcoming place. Arrive and freshen up,
               stay the night, eat well, pick up Kerala spices — and head out to rocks, windmills, viewpoints and
               off-road trails. Come for the view. Stay for the experience.
+            </p>
+            <p className="muted about-more">
+              Ramakkalmedu (also written Ramakalmedu) is a windy hill station in Idukki district, Kerala, right on
+              the Kerala–Tamil Nadu border. From the Ramakkal rock you look down on the farms and towns of the
+              Cumbum–Theni valley in Tamil Nadu. Nearby are the Kuravan–Kurathi statue, Amappara (Tortoise Rock) and
+              the windmill ridges. RKM Travel Hub is a local base for visitors: FreshUp rooms, dormitory, tent stay
+              and homestay, a café, a spices shop and off-road jeep safaris.
+            </p>
+            <p className="about-ml" lang="ml">
+              ഇടുക്കി ജില്ലയിൽ കേരള–തമിഴ്നാട് അതിർത്തിയിലുള്ള മനോഹരമായ മലമ്പ്രദേശമാണ് രാമക്കൽമേട്. രാമക്കല്ല്
+              വ്യൂപോയിന്റ്, കുറവൻ–കുറത്തി ശില്പം, ആമപ്പാറ, കാറ്റാടിപ്പാടങ്ങൾ എന്നിവയാണ് പ്രധാന കാഴ്ചകൾ.
+              രാമക്കൽമേട്ടിൽ ഫ്രഷ്അപ്പ്, ഡോർമിറ്ററി, ടെന്റ് സ്റ്റേ, ഭക്ഷണം, ജീപ്പ് സഫാരി എന്നിവയ്ക്ക് RKM Travel Hub-നെ
+              വിളിക്കൂ: +91 90746 85552.
             </p>
             <ArrowBtn onClick={() => scrollTo("contact")}>Contact for Details</ArrowBtn>
           </div>
@@ -659,7 +673,7 @@ function App() {
                 <>
                   From rocks to windmills:
                   <br />
-                  discover Ramakalmedu
+                  discover Ramakkalmedu
                 </>
               }
               text="Build your day around viewpoints, rock formations, windmill country, off-road routes and nearby attractions — all within reach of the hub."
@@ -817,7 +831,7 @@ function App() {
               playsInline
               preload="none"
               poster="/img/ramakalmedu-film-poster.webp"
-              aria-label="Short film of the Ramakalmedu landscape"
+              aria-label="Short film of the Ramakkalmedu landscape"
             />
             <div className="film-shade" />
             <div className="film-content">
@@ -910,7 +924,7 @@ function App() {
             <SectionHead
               tag="Gallery"
               title="The place is the experience"
-              text="Viewpoints, rocks, windmills, valleys, trails and local landmarks — straight from Ramakalmedu."
+              text="Viewpoints, rocks, windmills, valleys, trails and local landmarks — straight from Ramakkalmedu."
             />
             <div className="masonry">
               {gallery.map(([img, title], i) => (
@@ -932,7 +946,7 @@ function App() {
             <SectionHead
               tag="Our Team"
               title="Meet the people behind RKM"
-              text="Call or WhatsApp the right person directly — for stays, jeep safaris, spices and shopping at Ramakalmedu."
+              text="Call or WhatsApp the right person directly — for stays, jeep safaris, spices and shopping at Ramakkalmedu."
             />
             <div className="team-grid">
               {team.map((m) => (
@@ -992,7 +1006,7 @@ function App() {
               <Tag>FAQ</Tag>
               <h2 className="display-sm">Everything you need to know before you go</h2>
               <p className="muted">
-                Planning a trip to Ramakalmedu? Here are quick answers to the questions we hear most.
+                Planning a trip to Ramakkalmedu? Here are quick answers to the questions we hear most.
               </p>
               <div className="distance-list">
                 {[
@@ -1032,7 +1046,7 @@ function App() {
         <section className="section contact" id="contact">
           <div className="container">
             <div className="contact-card">
-              <Photo name="RamaKalMedu_view" alt="View from Ramakalmedu" sizes="100vw" className="contact-bg" />
+              <Photo name="RamaKalMedu_view" alt="View from Ramakkalmedu" sizes="100vw" className="contact-bg" />
               <div className="contact-shade" />
               <div className="contact-inner">
                 <div>
@@ -1045,7 +1059,7 @@ function App() {
                     Reconnect.
                   </h2>
                   <p>
-                    Ready to make your Ramakalmedu stop memorable? Contact RKM Travel Hub for stay, group, food and
+                    Ready to make your Ramakkalmedu stop memorable? Contact RKM Travel Hub for stay, group, food and
                     local experience enquiries.
                   </p>
                   <div className="hero-actions">
@@ -1062,7 +1076,7 @@ function App() {
                     <MapPin size={20} />
                     <div>
                       <small>Location</small>
-                      <strong>Ramakalmedu, Idukki, Kerala</strong>
+                      <strong>Ramakkalmedu, Idukki, Kerala</strong>
                     </div>
                   </li>
                   <li>
@@ -1108,7 +1122,7 @@ function App() {
               <LogoMark size={44} className="brand-logo" />
               <span className="brand-text">
                 <strong>RamaKalMedu.com</strong>
-                <small>RKM Travel Hub · Ramakalmedu, Idukki, Kerala</small>
+                <small>RKM Travel Hub · Ramakkalmedu, Idukki, Kerala</small>
               </span>
             </div>
             <SocialLinks />

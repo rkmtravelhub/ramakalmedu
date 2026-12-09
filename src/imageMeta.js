@@ -1,9 +1,9 @@
 // Auto-generated: actual pixel sizes of the optimized WebP images in public/img
 export const IMG = {
-  "20260927_065130": { s: [800, 600], l: [1600, 1200] },
-  "20260927_065544": { s: [800, 600], l: [1600, 1200] },
-  "20260927_065616": { s: [800, 600], l: [1600, 1200] },
-  "20260927_070308": { s: [800, 601], l: [1600, 1201] },
+  "ramakkalmedu_jeep_ride_morning_sky": { s: [800, 600], l: [1600, 1200] },
+  "ramakkalmedu_western_ghats_morning_hills": { s: [800, 600], l: [1600, 1200] },
+  "ramakkalmedu_tamilnadu_valley_morning_mist": { s: [800, 600], l: [1600, 1200] },
+  "ramakkalmedu_golden_sunrise_hills": { s: [800, 601], l: [1600, 1201] },
   "RamaKalMedu_Nature_view": { s: [800, 600], l: [1600, 1200] },
   "RamaKalMedu_Nature_view_WM": { s: [800, 600], l: [1600, 1200] },
   "RamaKalMedu_Nature_view_WM1": { s: [800, 315], l: [1600, 630] },

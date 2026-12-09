@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { ArrowRight, BedDouble, Car, Clock, Mail, Menu, MessageCircle, Minus, Phone, Plus, Shirt, Sunrise, Users, X } from "lucide-react";
 import { LogoMark } from "./Logo";
 import { ArrowBtn, CONTACT, MAPS_URL, PHONE_DISPLAY, Photo, SectionHead, SocialLinks, Tag } from "./App";
-import { guides, guideSlugs } from "./guides";
+import { extras, guides, guideSlugs } from "./guides";
 
 /* One template for every Ramakkalmedu guide page (data in ./guides.js). */
 
@@ -17,6 +17,7 @@ export default function GuidePage({ slug }) {
   const plan = g.steps;
   const tips = g.tips;
   const faqs = g.faqs;
+  const x = extras[slug];
   const nav = [
     ["Home", "/"],
     ["Travel Guide", "/travel-guide/"],
@@ -170,6 +171,27 @@ export default function GuidePage({ slug }) {
           </div>
         </section>
 
+        {x && (
+          <section className="section guide-more">
+            <div className="container">
+              <article className="guide-article">
+                <Tag>In detail</Tag>
+                <h2>{x.title}</h2>
+                {x.blocks.map(([h, p]) => (
+                  <React.Fragment key={h}>
+                    <h3>{h}</h3>
+                    <p>{p}</p>
+                  </React.Fragment>
+                ))}
+                <div className="guide-ml" lang="ml">
+                  <h3>{x.ml[0]}</h3>
+                  <p>{x.ml[1]}</p>
+                </div>
+              </article>
+            </div>
+          </section>
+        )}
+
         <section className="section">
           <div className="container">
             <SectionHead tag="Good to know" title="Tips for your visit" />
@@ -258,7 +280,7 @@ export default function GuidePage({ slug }) {
               <LogoMark size={44} className="brand-logo" />
               <span className="brand-text">
                 <strong>RamaKalMedu.com</strong>
-                <small>RKM Travel Hub · Ramakalmedu, Idukki, Kerala</small>
+                <small>RKM Travel Hub · Ramakkalmedu, Idukki, Kerala</small>
               </span>
             </a>
             <SocialLinks />

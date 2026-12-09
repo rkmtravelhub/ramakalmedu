@@ -253,6 +253,17 @@ export default function JeepSafari() {
                 </div>
               ))}
             </div>
+            <div className="guide-article guide-ml-wrap">
+              <div className="guide-ml" lang="ml">
+                <h3>രാമക്കൽമേട് ജീപ്പ് സഫാരി</h3>
+                <p>
+                  രാമക്കൽമേട്ടിൽനിന്ന് ആമപ്പാറയിലേക്കും കാറ്റാടിപ്പാടങ്ങളിലേക്കും തമിഴ്നാട് വ്യൂപോയിന്റുകളിലേക്കുമുള്ള
+                  ഓഫ്-റോഡ് ജീപ്പ് യാത്ര. ചെങ്കൽ പാതകളിലൂടെയും പുൽമേടുകളിലൂടെയുമുള്ള ഈ യാത്രയാണ് രാമക്കൽമേട്
+                  സന്ദർശനത്തിലെ ഏറ്റവും രസകരമായ ഭാഗം. കുടുംബങ്ങൾക്കും ഗ്രൂപ്പുകൾക്കും ജീപ്പ് ബുക്ക് ചെയ്യാൻ RKM Travel
+                  Hub-നെ വിളിക്കൂ: +91 90746 85552.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -363,7 +374,7 @@ export default function JeepSafari() {
               <LogoMark size={44} className="brand-logo" />
               <span className="brand-text">
                 <strong>RamaKalMedu.com</strong>
-                <small>RKM Travel Hub · Ramakalmedu, Idukki, Kerala</small>
+                <small>RKM Travel Hub · Ramakkalmedu, Idukki, Kerala</small>
               </span>
             </a>
             <SocialLinks />
